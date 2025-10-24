@@ -1,0 +1,209 @@
+/* ---------------- GLOBAL ---------------- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0f2f5, #e0e5ef);
+    color: #333;
+}
+
+/* ---------------- LOGIN & REGISTER PAGE ---------------- */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #14213D;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+input, select, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #14213D;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #14213D;
+    outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #14213D;
+    opacity: 0.7;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #14213D;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0f0c2f;
+}
+
+/* Messages */
+p.error-msg {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p.success-msg {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Register link */
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #14213D;
+}
+
+.register-link a {
+    color: #14213D;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.register-link a:hover {
+    color: #0f0c2f;
+}
+
+/* ---------------- USER/ADMIN CONTAINER ---------------- */
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #14213D;
+}
+
+/* Admin table */
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 900px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    word-wrap: break-word;
+    max-width: 250px;
+}
+
+th {
+    background: #14213D;
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #e1f0ff;
+}
+
+/* Action buttons inside table */
+table button {
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    background: #14213D;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+table button:hover {
+    background: #0f0c2f;
+}
+
+/* Logout button */
+.view-btn {
+    display: block;
+    margin: 20px auto 0;
+    text-align: center;
+    background: #14213D;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #0f0c2f;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .container, .login-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    th, td {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    input, select, textarea, button {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complaint Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Complaint Management System</h1>
+    <form id="complaintForm" action="register_complaint.php" method="POST">
+      <input type="text" name="name" placeholder="Enter your name" required>
+      <input type="email" name="email" placeholder="Enter your email" required>
+      <select name="category" required>
+        <option value="" disabled selecte                         d>Choose complaint category</option>
+        <option>Service Issue</option>
+        <option>Payment Problem</option>
+        <option>Product Defect</option>
+        <option>Others</option>
+      </select>
+      <textarea name="description" rows="4" placeholder="Describe your complaint" required></textarea>
+      <button type="submit">Submit Complaint</button>
+    </form>
+    <a href="view_complaints.php" class="view-btn">View Complaints</a>
+    <a href="admin_login.php" class="view-btn">Admin Login</a>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
